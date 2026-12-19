@@ -21,7 +21,8 @@ classifiers = [
     "Programming Language :: Python :: 3.12",
 ]
 dependencies = [
-    "mcp>=1.0.0",
+    # Tool dispatch uses the v1 Server.list_tools and Server.call_tool decorators.
+    "mcp>=1.28,<2",
     "proxmoxer>=2.0.0",
     "httpx>=0.27.0",
     "paramiko>=3.4.0",
