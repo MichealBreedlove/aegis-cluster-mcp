@@ -28,7 +28,7 @@ Instead of copy-pasting API outputs into Claude, this server lets Claude **direc
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/yourusername/aegis-cluster-mcp.git
+git clone https://github.com/MichealBreedlove/aegis-cluster-mcp.git
 cd aegis-cluster-mcp
 pip install -e .
 ```
